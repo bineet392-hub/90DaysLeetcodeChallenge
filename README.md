@@ -6,4 +6,5 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/bineet392-hub/90DaysLeetcodeChallenge/tree/master/0007-reverse-integer) |
+| [2235-add-two-integers](https://github.com/bineet392-hub/90DaysLeetcodeChallenge/tree/master/2235-add-two-integers) |
 <!---LeetCode Topics End-->
